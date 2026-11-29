@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор — СмолФин</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <nav><a href="index.html">Назад</a><a href="materials.html">Справочный<br>материал</a><a href="lessons.html">Уроки</a></nav>
+  <main>
+<header><h1>Калькулятор финансов</h1></header>
+<form id="form">
+<label for="income">Сколько к тебе приплывает монеток в месяц</label>
+<input id="income" type="number" inputmode="decimal" min="0" step="any" placeholder="руб/мес" required>
+<h2>Куда уплывают твои монетки каждый месяц</h2>
+<div id="expenses"><div class="row"><span>Еда</span><input class="expense" type="number" inputmode="decimal" min="0" step="any" placeholder="руб/мес" aria-label="Еда"></div></div>
+<button type="button" id="add" class="link">Добавить +</button>
+<label for="savings">Сколько монеток ты запасаешь у себя в болоте?</label>
+<input id="savings" type="number" inputmode="decimal" min="0" step="any" placeholder="руб/мес">
+<button class="btn">Посчитать</button>
+</form>
+<section id="result" hidden aria-live="polite"><p id="lead"></p><div class="box" id="value"></div><p id="comment"></p><img class="frog" id="mood" src="img/happy.png" alt=""></section>
+  </main>
+  <a class="up" href="#top" aria-label="Наверх"><img src="img/up.png" alt=""></a>
+  <script src="calc.js"></script>
+</body>
+</html>
